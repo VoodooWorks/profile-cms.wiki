@@ -1,3 +1,6 @@
+Dev: [http://dev.kaput.me/](http://dev.kaput.me/)
+Master: [http://kaput.me/](http://kaput.me/)
+
 # Design proposal and workflow 
 
 [Profiles](https://www.dropbox.com/s/xbj6dgetinere6s/20150127_140210_Fairey%20St.jpg?dl=0)
