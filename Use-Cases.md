@@ -1,5 +1,3 @@
-# Use Cases:
-
 ###Name: Login
 
 Primary Actor: User
