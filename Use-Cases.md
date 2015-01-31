@@ -107,13 +107,13 @@ Main Success Scenario (BASIC FLOW)
 
 Extensions (Alternate Flow)
  1. Mandatory Field is not Valid
-    Occurs at step 3:
-        1. System reloads profile editor page with error beside mandatory page
-        2. Return to step 1
+      Occurs at step 3:
+      1. System reloads profile editor page with error beside mandatory page
+      2. Return to step 1
  2. Non-Mandatory Field is Empty
-    Occurs at step 5:
-        1. System uses default information for field data
-        2. Return to step 5
+      Occurs at step 5:
+      1. System uses default information for field data
+      2. Return to step 5
 
 ***
 
@@ -157,17 +157,9 @@ Main Success Scenario (BASIC FLOW)
         <td>5.System reloads page with new list of accounts</td>
     </tr>
 </table>
-Extensions (Alternate Flow)
- 1. Username Does Not Exist
-      Occurs at step 4:
-      1. System returns to home page with error saying username/password are not valid
-      2. Return to step 1
- 2. Password Does Not Match
-    Occurs at step 5:
-     1. System returns to home page with error saying username/password are not valid
-     2.	Return to step 1
+
 Extensions (Alternate Flow)
  1. Admin does not click confirm. Clicks cancel instead
-     Occurs at step 3:
+      Occurs at step 3:
       1. System reloads the page and does not delete the account
       2. Return to step 1
