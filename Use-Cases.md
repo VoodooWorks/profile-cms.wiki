@@ -44,6 +44,7 @@ Main Success Scenario (BASIC FLOW)
     <tr>
         <td></td>
         <td> 6.System forwards user to profile editor page</td>
+    </tr>
 </table>
 
 Extensions (Alternate Flow)
@@ -63,72 +64,102 @@ Extensions (Alternate Flow)
 Primary Actor: User
 
 Stakeholders and Interests:
-•	User – to change profile settings
+* User – to change profile settings
 
 Preconditions:
-•	Web Server is running
-•	Website has not been previously accessed/ cached
-•	Internet Connection
-•	User is logged in successfully
-•	System has loaded successfully all known information about the user
+* Web Server is running
+* Website has not been previously accessed/ cached
+* Internet Connection
+* User is logged in successfully
+* System has loaded successfully all known information about the user
 
 Postconditions:
-•	User ‘s content is saved
+* User ‘s content is saved
 
 
 Main Success Scenario (BASIC FLOW)
-1.	User changes data
-2.	User clicks the save button	
-
-
-3.	System checks for mandatory fields
-4.	System checks for changed fields
-5.	System saves changed data
-6.	System reloads profile editor page and prompts message data was saved
+<table>
+    <tr>
+        <td>1.User changes data</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>2.User clicks the save button </td>
+        <td></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td>3.System checks for mandatory fields</td>
+    </tr>
+    <tr>
+        <td></td>
+        <td>4.System checks for changed fields </td>
+    </tr>
+    <tr>
+        <td></td>
+        <td>5.System saves changed data </td>
+    </tr>
+    <tr>
+        <td></td>
+        <td> 6.	System reloads profile editor page and prompts message data was saved </td>
+    </tr>
+</table>
 
 Extensions (Alternate Flow)
-1.	Mandatory Field is not Valid
-        Occurs at step 3:
-i.	System reloads profile editor page with error beside mandatory page
-ii.	Return to step 1
-2.	Non-Mandatory Field is Empty
+ 1. Mandatory Field is not Valid
+    Occurs at step 3:
+        1. System reloads profile editor page with error beside mandatory page
+        2. Return to step 1
+ 2. Non-Mandatory Field is Empty
     Occurs at step 5:
-i.	System uses default information for field data
-ii.	Return to step 5
+        1. System uses default information for field data
+        2. Return to step 5
+
 ***
+
 ###Name:  Delete Account via Admin
 
 Primary Actor: Admin
 
 Stakeholders and Interests:
-•	Admin– to make system changes
+* Admin– to make system changes
 
 Preconditions:
-•	Web Server is running
-•	Internet Connection
-•	Admin is logged in successfully
-•	Admin page has loaded all website content
+* Web Server is running
+* Internet Connection
+* Admin is logged in successfully
+* Admin page has loaded all website content
 
 Postconditions:
-•	Account is deleted
+* Account is deleted
 
 
 Main Success Scenario (BASIC FLOW)
-1.	Admin Selects delete option beside account
-
-
-
-3.	Admin clicks confirm	
-
-
-2.	System prompts for confirmation of the pending deleted account
-
-
-4.	System deletes users profile and account settings
-5.	System reloads page with new list of accounts
+<table>
+    <tr>
+        <td>1.Admin Selects delete option beside account</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td></td>
+        <td>2.System prompts for confirmation of the pending deleted account</td>
+    </tr>
+    <tr>
+        <td>3.Admin clicks confirm</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td>4.System deletes users profile and account settings</td>
+    </tr>
+    <tr>
+        <td></td>
+        <td>5.System reloads page with new list of accounts</td>
+    </tr>
+</table>
 
 Extensions (Alternate Flow)
-1.	Admin does not click confirm. Clicks cancel instead
+ 1. Admin does not click confirm. Clicks cancel instead
         Occurs at step 3:
-i.	System reloads the page and does not delete the account
-ii.	Return to step 1
+            1. System reloads the page and does not delete the account
+            2. Return to step 1
