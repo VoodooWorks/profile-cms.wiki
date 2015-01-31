@@ -1,6 +1,7 @@
 ###Name: Login
 
 Primary Actor: User
+
 Actors: Site Admin
 
 Stakeholders and Interests:
