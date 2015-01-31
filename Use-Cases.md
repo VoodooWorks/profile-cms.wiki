@@ -168,6 +168,6 @@ Extensions (Alternate Flow)
      2.	Return to step 1
 Extensions (Alternate Flow)
  1. Admin does not click confirm. Clicks cancel instead
-        Occurs at step 3:
-        1. System reloads the page and does not delete the account
-        2. Return to step 1
+     Occurs at step 3:
+      1. System reloads the page and does not delete the account
+      2. Return to step 1
