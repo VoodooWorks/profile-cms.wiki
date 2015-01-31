@@ -157,9 +157,17 @@ Main Success Scenario (BASIC FLOW)
         <td>5.System reloads page with new list of accounts</td>
     </tr>
 </table>
-
+Extensions (Alternate Flow)
+ 1. Username Does Not Exist
+      Occurs at step 4:
+      1. System returns to home page with error saying username/password are not valid
+      2. Return to step 1
+ 2. Password Does Not Match
+    Occurs at step 5:
+     1. System returns to home page with error saying username/password are not valid
+     2.	Return to step 1
 Extensions (Alternate Flow)
  1. Admin does not click confirm. Clicks cancel instead
         Occurs at step 3:
-            1. System reloads the page and does not delete the account
-            2. Return to step 1
+        1. System reloads the page and does not delete the account
+        2. Return to step 1
