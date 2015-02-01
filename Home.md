@@ -12,7 +12,7 @@ Master: [http://kaput.me/](http://kaput.me/)
 
 [Edit pages](https://www.dropbox.com/s/db37wxtoyv9unlp/20150127_140200_Fairey%20St.jpg?dl=0)
 
-# Pages
+# Demo Pages
 
 [Welcome & Login](http://kaput.me/)
 
