@@ -24,7 +24,7 @@ Master: [http://kaput.me/](http://kaput.me/)
 
 [Projects](http://kaput.me/profile/bensoer/projects)
 
-[Resume](http://kaput.me/profile/bensoer/resume
+[Resume](http://kaput.me/profile/bensoer/resume)
 
 [Admin](http://kaput.me/superuser)
 
