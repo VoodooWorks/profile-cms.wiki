@@ -22,9 +22,9 @@ Master: [http://kaput.me/](http://kaput.me/)
 
 [Profile](http://kaput.me/profile/bensoer)
 
-[Projects](http://kaput.me/projects/bensoer)
+[Projects](http://kaput.me/profile/bensoer/projects)
 
-[Resume](http://kaput.me/resume/bensoer)
+[Resume](http://kaput.me/profile/bensoer/resume
 
 [Admin](http://kaput.me/superuser)
 
